@@ -9,7 +9,7 @@ Applying neural style transfer to minimize staining batch effects in H&E histolo
 - **Libraries:** NumPy, Matplotlib
 
 ## Overview
-Batch effects — variations in staining, scanning, or sample preparation — are a common challenge in computational pathology. They can degrade model performance when training data comes from multiple sources. This project explores neural style transfer as a lightweight approach to harmonize the visual style of H&E images across batches.
+Batch effects such as variations in staining, scanning, or sample preparation are a common challenge in computational pathology. They can degrade model performance when training data comes from multiple sources. This project explores neural style transfer as a lightweight approach to harmonize the visual style of H&E images across batches.
 
 A learnable image tensor is optimized directly using MSE loss against VGG16 intermediate features of a target image, transferring the target's staining style onto the input image while preserving its underlying tissue content.
 
@@ -48,4 +48,4 @@ High scores on both metrics indicate successful style transfer with minimal cont
 ```bash
 pip install torch torchvision transformers numpy matplotlib
 ```
-Clone the repo and run `he_batch_effect.ipynb` in Jupyter or VS Code. No external datasets are required — substitute your own H&E image pair as the input and target images.
+Clone the repo and run `he_batch_effect.ipynb` in Jupyter or VS Code. No external datasets are required; substitute your own H&E image pair as the input and target images.
